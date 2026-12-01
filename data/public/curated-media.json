@@ -3,12 +3,23 @@
   "editorial_note": "Titles are user-provided or inherited from prior site work; they are not independently verified. Approval flags control inclusion in this prototype, not copyright ownership.",
   "items": [
     {
-      "id": "yt-8VbESZSavUE",
+      "id": "yt-dsr3u_f4nKA",
       "category": "music",
-      "title": "Lauren Daigle — When God Says Not Yet",
-      "youtube_id": "8VbESZSavUE",
-      "url": "https://www.youtube.com/watch?v=8VbESZSavUE",
-      "description": "Music selection supplied for the Hanover archive.",
+      "title": "Calming Worship Playlist for Inner Peace | New Gospel Songs",
+      "youtube_id": "dsr3u_f4nKA",
+      "url": "https://www.youtube.com/watch?v=dsr3u_f4nKA",
+      "description": "Music selection supplied for the Hanover archive featuring gospel and worship music.",
+      "origin": "current-user-list",
+      "verification": "user-supplied",
+      "approved": true
+    },
+    {
+      "id": "yt-Kxi8Ciscf04",
+      "category": "music",
+      "title": "Chloe Pourmorady Ensemble — Elohai Neshama",
+      "youtube_id": "Kxi8Ciscf04",
+      "url": "https://www.youtube.com/watch?v=Kxi8Ciscf04",
+      "description": "Music selection supplied for the Hanover archive featuring a musical interpretation of a traditional Jewish morning prayer.",
       "origin": "current-user-list",
       "verification": "user-supplied",
       "approved": true
